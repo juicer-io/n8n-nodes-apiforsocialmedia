@@ -1,0 +1,20 @@
+{
+	"node": "n8n-nodes-apiforsocialmedia.apiForSocialMediaTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Marketing & Content"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.apiforsocialmedia.com/authentication"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://docs.apiforsocialmedia.com"
+			}
+		]
+	}
+}

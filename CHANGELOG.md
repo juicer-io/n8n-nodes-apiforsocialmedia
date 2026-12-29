@@ -10,3 +10,5 @@ First version.
   - Social Data: search posts, look up profiles
 - **API for Social Media Trigger** node: post published, post failed, channel expired
 - **API for Social Media API** credential (API key)
+
+Note: the trigger passed its offline checks but was not yet tested against the live service in this version.

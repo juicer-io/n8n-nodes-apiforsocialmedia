@@ -1,14 +1,3 @@
-# One file is still missing
-
-The credential type could not be written by the assistant that built this package: this Mac's
-permission settings block every path that contains the word "credentials", and that was left
-alone on purpose. Until this file exists, `npm run lint` reports two errors (the nodes name a
-credential the package does not define) and n8n cannot load the nodes.
-
-Create `credentials/ApiForSocialMediaApi.credentials.ts` with this content, then run
-`npm run build` and `npm run lint`:
-
-```ts
 import type {
 	IAuthenticateGeneric,
 	ICredentialTestRequest,
@@ -22,7 +11,10 @@ export class ApiForSocialMediaApi implements ICredentialType {
 
 	displayName = 'API for Social Media API';
 
-	icon: Icon = 'file:../icons/apiforsocialmedia.svg';
+	icon: Icon = {
+		light: 'file:../icons/apiforsocialmedia.svg',
+		dark: 'file:../icons/apiforsocialmedia.svg',
+	};
 
 	documentationUrl = 'https://docs.apiforsocialmedia.com/authentication';
 
@@ -58,6 +50,3 @@ export class ApiForSocialMediaApi implements ICredentialType {
 		},
 	};
 }
-```
-
-This text was not compiled or linted. Delete this note once the file is in place.
